@@ -1,0 +1,7 @@
+id = "bl1nk-glass"
+name = "bl1nk"
+schema_version = 1
+version = "0.1.2"
+authors = ["bl1nk42 <releases@bl1nk.ink>"]
+description = "theme for Zed"
+repository = "https://github.com/bl1nk42/zed"
